@@ -29,7 +29,8 @@
     # fixed frame for compensating motion between scan and image (empty: no compensation)
     lidar_odom_frame: ""
     # rotation applied to the points in their TF frame, if the TF doesn't match the mounting
-    # (Spot hamilton: Mid-360 upside down, TF identity -> [180.0, 0.0, 0.0])
+    # (e.g. an upside-down Mid-360 whose TF is identity -> [180.0, 0.0, 0.0]; leave at 0 if the
+    # TF already includes the flip, or the points are flipped twice and the calibration fails)
     lidar_mount_rpy_deg: [0.0, 0.0, 0.0]
     lidar_timeout_s: 2.0
     lidar_wait_s: 30.0
